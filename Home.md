@@ -59,7 +59,10 @@ Welcome to the virtualbox-6.0 wiki!
                 *lib32stdc++6*  g++-multilib
               libssl-dev  libvpx-dev  libopus-dev  libqt5core5a qt5-default
               linux-headers-$(uname -r) libqt5x11extras5-dev
+   libqt5x11extras5-dev 
               
-         
+ sudo apt-get install dkms iasl xsltproc libxml2-dev libidl-dev libcurl4-openssl-dev libssl-dev libvpx-dev libpng12-dev libsdl1.2-dev libxcursor-dev libxinerama-dev libxrandr-dev libxmu-dev qt5-default python-dev libdevmapper-dev libcap-dev gcc-multilib makeself libpam0g-dev libqt5x11extras5-dev default-jdk texlive-full qttools5-dev-tools        
+
+
 
 788b8321096ca6f86658ec1d9ae7a72e *VirtualBox-4.0.28.tar.bz2   
